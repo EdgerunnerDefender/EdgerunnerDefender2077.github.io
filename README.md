@@ -1,2 +1,3 @@
 # EdgerunnerDefender2077.github.io
-Journey to best Cyber defender
+
+A static cybersecurity journal built for GitHub Pages.

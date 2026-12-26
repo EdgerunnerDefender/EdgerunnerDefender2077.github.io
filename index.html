@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Notes on cybersecurity, defensive engineering, and the work of becoming a better defender." />
+    <title>Edgerunner Defender — Cybersecurity Notes</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23171715'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='Arial' font-size='18' font-weight='700' fill='%23efede7'%3EED%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Edgerunner Defender home">
+        <span class="brand-mark" aria-hidden="true">ED</span>
+        <span>Edgerunner Defender</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="active" href="/">Journal</a>
+        <a href="#about">About</a>
+        <a href="mailto:hello@edgerunnerdefender.dev">Contact</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Field notes / 2026</p>
+          <h1 id="page-title">The work of<br /><em>staying ahead.</em></h1>
+          <p class="intro">A journal about building secure systems, understanding attackers, and learning to defend with intention.</p>
+        </div>
+        <aside class="hero-status" aria-label="Current focus">
+          <p>Currently tracking</p>
+          <div class="status-line">
+            <span class="status-dot"></span>
+            <strong>Threat intelligence</strong>
+          </div>
+          <div class="status-line">
+            <span class="status-dot"></span>
+            <strong>Cloud security</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="feed" aria-labelledby="latest-heading">
+        <div class="feed-toolbar">
+          <h2 id="latest-heading">Latest dispatches</h2>
+          <div class="filters" aria-label="Filter articles">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="defense">Defense</button>
+            <button class="filter" type="button" data-filter="research">Research</button>
+            <button class="filter" type="button" data-filter="field-notes">Field notes</button>
+          </div>
+        </div>
+
+        <div class="article-grid">
+          <article class="featured-card" data-category="defense">
+            <a href="posts/building-a-security-mindset.html" aria-label="Read Building a Security Mindset">
+              <div class="card-art art-grid" aria-hidden="true">
+                <div class="target-ring ring-one"></div>
+                <div class="target-ring ring-two"></div>
+                <div class="target-ring ring-three"></div>
+                <div class="crosshair"></div>
+                <span class="coordinate coordinate-a">35.6762° N</span>
+                <span class="coordinate coordinate-b">139.6503° E</span>
+              </div>
+              <div class="card-meta">
+                <span class="category">Defense</span>
+                <time datetime="2026-01-18">JAN 18, 2026</time>
+                <span>8 MIN</span>
+              </div>
+              <h3>Building a Security Mindset in a Noisy World</h3>
+              <p>How to replace reactive fear with repeatable habits, sharper questions, and durable defensive systems.</p>
+              <span class="read-link">Read dispatch <span aria-hidden="true">↗</span></span>
+            </a>
+          </article>
+
+          <article class="article-card" data-category="research">
+            <a href="posts/threat-models.html">
+              <div class="card-meta">
+                <span class="category">Research</span>
+                <time datetime="2026-01-10">JAN 10, 2026</time>
+              </div>
+              <h3>Threat Models Are Living Documents</h3>
+              <p>A practical framework for keeping assumptions current as systems, people, and adversaries change.</p>
+              <span class="read-link">Read article <span aria-hidden="true">↗</span></span>
+            </a>
+          </article>
+
+          <article class="article-card" data-category="field-notes">
+            <a href="posts/home-lab.html">
+              <div class="card-meta">
+                <span class="category">Field notes</span>
+                <time datetime="2025-12-29">DEC 29, 2025</time>
+              </div>
+              <h3>What I Learned from Building a Home Lab</h3>
+              <p>Small infrastructure, useful telemetry, and the surprising lessons hidden in an isolated network.</p>
+              <span class="read-link">Read article <span aria-hidden="true">↗</span></span>
+            </a>
+          </article>
+
+          <article class="article-card" data-category="defense">
+            <a href="posts/detect-less-noise.html">
+              <div class="card-meta">
+                <span class="category">Defense</span>
+                <time datetime="2025-12-14">DEC 14, 2025</time>
+              </div>
+              <h3>Detect Less. Understand More.</h3>
+              <p>Why a smaller set of high-context detections often gives a defense team more leverage.</p>
+              <span class="read-link">Read article <span aria-hidden="true">↗</span></span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-heading">
+        <p class="section-number">01 / ABOUT</p>
+        <div>
+          <h2 id="about-heading">I’m Edgerunner.</h2>
+          <p>A cybersecurity student and defensive engineer documenting the journey: from first principles to real-world systems. This journal is where I collect what I’m learning, what I’m testing, and what changes my mind.</p>
+        </div>
+        <a class="text-link" href="mailto:hello@edgerunnerdefender.dev">Say hello <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="/">
+        <span class="brand-mark" aria-hidden="true">ED</span>
+        <span>Edgerunner Defender</span>
+      </a>
+      <p>© 2026 / Built for the long game</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
